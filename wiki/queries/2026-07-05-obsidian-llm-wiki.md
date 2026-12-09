@@ -20,8 +20,8 @@ date: 2026-07-05
 
 | 實作 | 型態 | 特點 |
 |---|---|---|
-| Karpathy LLM Wiki | Obsidian 官方插件 | entity/concept 頁 + 對話式查詢；官方評分 95/100、10 語系 |
-| claude-obsidian | Claude Code plugin | `.raw/` 唯讀、10 skills、hot cache 保留 session context |
+| Karpathy LLM Wiki | [[Obsidian]] 官方插件 | entity/concept 頁 + 對話式查詢；官方評分 95/100、10 語系 |
+| claude-obsidian | [[Claude-Code\|Claude Code]] plugin | `.raw/` 唯讀、10 skills、hot cache 保留 session context |
 | second-brain (NicholasSpisak) | 跨 agent skills | `/second-brain-{ingest,query,lint}`；支援 Claude Code/Codex/Cursor/Gemini |
 
 ## 對本 Vault 的啟示

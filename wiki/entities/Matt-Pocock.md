@@ -5,7 +5,7 @@ tags:
   - person
   - ai/workflow
   - typescript
-updated: '2026-07-24'
+updated: 2026-12-02
 source_count: 1
 ---
 
@@ -13,7 +13,7 @@ source_count: 1
 
 **Matt Pocock** 是知名的 TypeScript 講師與 AI 工程化工作流推廣者（AI Hero 創辦者）。
 
-他致力於推進 AI Agent（如 Claude Code, Cursor 等）在真實工程環境中的實用性，倡導擺脫無規範的「Vibe Coding」，轉向基於標準作業程序（SOP）與測試驅動開發（TDD）的嚴謹 AI 開發工作流。
+他致力於推進 AI Agent（如 [[Claude-Code|Claude Code]], Cursor 等）在真實工程環境中的實用性，倡導擺脫無規範的「Vibe Coding」，轉向基於標準作業程序（SOP）與測試驅動開發（TDD）的嚴謹 AI 開發工作流。
 
 ---
 
@@ -28,3 +28,7 @@ source_count: 1
 ## 🔗 相關概念與連結
 *   [[Matt-Pocock-Skills-for-Real-Engineers]] — 其發起的 Agent 技能庫
 *   [[AI-產品開發工作流]] — AI 輔助軟體開發方法論
+
+## 來源
+
+- [[mattpocockskills Skills for Real Engineers. Straight from my .agents directory]]（好工具推薦，GitHub README）

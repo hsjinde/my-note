@@ -1,7 +1,7 @@
 ---
 title: MCP（Model Context Protocol）
 tags: [MCP, AI, 工具, 協定, agent]
-updated: 2026-07-21
+updated: 2026-12-02
 source_count: 1
 ---
 
@@ -45,7 +45,7 @@ source_count: 1
 ## 在這個 Vault 的應用
 
 - [[OpenCode]] 掛載多個 MCP server（obsidian／NotebookLM／Playwright／桌面自動化）作為原生工具。
-- 本 vault 的筆記操作備選方案 `mcpvault` 就是一個 Obsidian MCP server。
+- 本 vault 的筆記操作備選方案 `mcpvault` 就是一個 [[Obsidian]] MCP server。
 
 ## 相關概念
 

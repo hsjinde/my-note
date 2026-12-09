@@ -1,7 +1,7 @@
 ---
 title: Claude Code Skills
 tags: [Claude Code, Skills, 工具]
-updated: 2026-07-21
+updated: 2026-12-02
 source_count: 2
 ---
 
@@ -13,7 +13,7 @@ source_count: 2
 
 | Skill | 用途 |
 |---|---|
-| `obsidian-markdown` | 建立/編輯 Obsidian Flavored Markdown（wikilink、callout、frontmatter、tag）|
+| `obsidian-markdown` | 建立/編輯 [[Obsidian]] Flavored Markdown（wikilink、callout、frontmatter、tag）|
 | `json-canvas` | 建立/編輯 `.canvas` 檔案（node、edge、group）|
 | `obsidian-canvas-creator` | 從文字內容生成 Canvas（MindMap/freeform）|
 | `obsidian-bases` | 建立/編輯 `.base` 資料庫視圖（filter、formula、view）|

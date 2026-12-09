@@ -456,3 +456,113 @@ Windows PowerShell 5.1 的 `Get-Content` 預設以 ANSI 讀 UTF-8，中文全部
 - `entities/Postfix-Manager.md` 遠端版仍寫死 Nginx SSL Stream 的對外埠號，這正是作品集簡報刻意脫敏的項目。改為「未被主機商封鎖的高位埠」概括描述，頁首補 note 標明本頁不記具體座標（埠、內網位址、封鎖網段、主機商、OS 版本）——`hsjinde/my-note` 是 public repo，`wiki/` 對 GitHub 無遮蔽效果。**注意：從 HEAD 移除不等於從 git 歷史移除，舊 commit 仍查得到該數字。**
 
 **未動**：`concepts/TCP-轉發與-portfwd.md` 已檢查無敏感座標；`工作專案/` 唯讀原始區未改。
+
+## [2026-12-02] ingest | A 批：2026-09／10／11 工作紀錄 → 新增 2 頁、更新 3 頁
+
+距上次 wiki 動作（08-18）三個半月。盤點後分三批，使用者裁示先做 A 批（含 Bubble-Beam 新頁）。
+
+**新增（2）**
+
+- `concepts/靜默失效與對帳.md` — 跨四個專案抽出的可觀測性教訓：四種形態（偵測器盲區、管線漏送不自癒、「完成」狀態錯位、上游自己改了）與七條對策（多來源對帳、快速路徑＋排程保險、讓失敗說得出原因、寧可留白、修工具不只修環境、防對帳本身出錯、驗證寫明沒驗什麼）。納入 08 月誌的 watchdesk 三來源對帳手法。
+- `entities/Bubble-Beam.md` — 推翻 08-17「知識密度低、不建頁」的判斷：9～11 月累積出可重用的維護法則（Wilson 下界看門檻不看名次、版本換代箭頭不可比、文案不寫會過期的排名、兩來源收錄與美國日期差一天、牌表過濾＋WARNING 護欄、上游變動的備援、當輪 commit 紀律）。
+
+**更新（3）**
+
+- `entities/my-note-web.md` — 新增〈維運演進〉：9/9 同步事故（tree 對帳、Cron 每小時、截斷即拋錯等護欄）、`updatedAt` 與 `date` 分離、10/16 `note:<path>` 加法遷移修 503、語法上色門檻；在原〈Sharded KV〉〈雙管線同步〉兩節加修正註記。source_count 1→3。
+- `entities/CORE-PULSE.md` — 新增〈維運紀錄〉：10/12 `/ask` 上游下架模型、單一常數、上游 body 只進 log、腳本一併修；看板補「手工摘錄、不自動同步」。source_count 2→4。
+- `entities/Osaka-Vault.md` — 新增〈實戰驗證〉：出發前行程收斂、📌 紀律、儀表板回寫成主要編輯路徑。source_count 1→2。
+
+**交叉連結**：`SRE-學習路徑`、`Postfix-Manager`、`Ethan` 各補一條入鏈到新頁；`index.md` 登錄 2 新頁、更新 3 列來源數，「待消化」區列出 B 批（作品集改版）、C 批（LeetCode 52→61）與逾期的健康檢查。
+
+**刻意不建**：AI CRS（公開 repo 只記交付層級，無可提煉知識）；watchdesk 暫不獨立建頁（來源只有 08 月誌一節，手法已併入概念頁）。
+
+**脫敏**：未寫入 VPS 磁碟水位、攻擊網段、登入來源、行程日期與訂位資訊、具體店名與班次；模型名只寫「寫死的模型被下架」。
+
+## [2026-12-02] ingest | B 批：作品集 6 份簡報（08-25 改版）→ 更新 6 頁
+
+承 A 批，使用者裁示續做 B 批。六份簡報在 08-25 改版（補「為什麼做這個」、實跑數字、面試問答、誠實聲明），wiki 對應頁仍停在 08-14 版。
+
+**修正（事實錯誤）**
+
+- `entities/CORE-PULSE.md` — 原寫 `/telemetry`「實時波形觀測台：即時渲染服務指標與延遲分佈」，改版簡報明確否認：它是 WebGL 訊號分析器，FPS 為真、相位頻率為合成、syslog 為模擬，**不是監控儀表板**。改寫該條並新增〈`/telemetry` 的定位〉一節（lazy route、資源釋放、500KB 警告線的知情取捨、站上真正在量的三項可觀測性）；補〈為什麼做〉三約束與 16 檔／80 測試／6 E2E。
+
+**補充**
+
+- `entities/my-note-web.md` — 數字改 284 公開／45 私有；`PUBLIC_FOLDERS` 補 `靈感/`；記下簡報當時寫明「`個人學習/` 261 篇還撐得住」、七週後正是這包撞上限；新增〈另外兩個取捨〉（409 衝突不自動 merge、不裝 Router/Tailwind）與 `mockKV` 1.2 秒測試。
+- `entities/Osaka-Web.md` — SSG vs SSR 取捨（內容靜態、狀態動態）、行程真值留在 Markdown；測試數改 36 檔／188（原 54+4 為舊版數字）；把 A 批暫放在 Osaka-Vault 的 09 月網站端補強（錯誤分類、地圖連結）移到這頁。source_count 1→2。
+- `entities/Osaka-Vault.md` — 清點數字（161 頁／148 實體）、起點的幻覺事件與「核心是資料治理」、規則寫在 `core_rules.md` 而非 prompt、R2 404 的排查過程與「跨系統識別碼不用非 ASCII」、增量消化省八成 token。
+- `entities/Postfix-Manager.md` — 〈為什麼做：三次撞牆〉、四層 stream vs 換主機商／七層的取捨、DNS 記錄產出、雜湊備份自我修復、「計數為 0」訊號。維持頁首不記具體座標的約定。
+- `entities/Ethan.md` — 新增〈能力邊界〉（無 K8s、無 Prometheus／Grafana、無 on-call）與作品集寫作紀律；**技術棧表取自 2026-05 剪藏，列有 Kubernetes、Prometheus/Grafana，與誠實聲明衝突**——未刪原表，以 warning callout 標註並說明以較新聲明為準。source_count 1→2。
+
+**index**：Ethan、Osaka-Web 來源數 1→2；待消化移除 B 批。
+
+**待使用者決定**：`entities/Ethan.md`〈基礎設施〉寫有 VPS 主機商名稱，而 `Postfix-Manager` 頁與作品集維護備註都把「主機商」列為不公開座標。本次未改，留待確認。
+
+## [2026-12-02] fix | Ethan 頁移除 VPS 主機商名稱
+
+使用者裁示「移除」。`entities/Ethan.md`〈基礎設施〉的主機商名稱改為「VPS（主機商不記錄）」，與 `Postfix-Manager` 頁頭及作品集維護備註的座標脫敏約定一致。`wiki/` 內已無該名稱。
+
+**未處理（唯讀原始區）**：同一名稱仍出現在 `Clippings/職涯/SRE Engineer & AI Systems Developer.md`（2 處）與 `工作專案/Postfix-Manager/Postfix-Manager-技術分享筆記.md`（1 處，列為封埠廠商舉例），且舊 commit 歷史仍查得到。
+
+## [2026-12-02] ingest | C 批：LeetCode 新題解 9 篇 + 路線圖 → 改寫 NeetCode-刷題路線
+
+承 B 批，使用者裁示續做 C 批。`concepts/NeetCode-刷題路線.md` 停在 06-05（「52 篇解題筆記」），之後新增 9 篇題解（11、22、36、74、76、138、167、739、853），另有 `110 (1)` 改名為 543。
+
+**覆蓋統計重算**：用腳本逐列解析路線圖表格（分類、連結、日期欄），連結逐一對照 `Solution/` 實際檔名。結果：路線圖 18 分類 155 題，52 題有筆記、42 題有完成日期。舊表的部分數字是把斷鏈（21、57）與重複連結（39→40）也算進去，這次改以實際存在的筆記計，所以 Linked List 8→7、Intervals 3→2 是更正，不是退步。表格改成「已解（有日期）」「有解題筆記」兩欄，並註明兩欄不是包含關係。
+
+**新增段落**：進度節奏（08-27 起依路線圖逐分類推進）、路線圖以外的 7 題、高頻陷阱（取自 9 篇新題的〈常見誤區〉，只留可遷移的模式）、解題筆記規範（`leetcode-note` skill 的兩條規則，來源 `2026-09 工作紀錄`）。常用模式表補「單調堆疊存 index」「對答案二分」。
+
+**路線圖待修（原始筆記唯讀，只列在 wiki）**：21、57 斷鏈；Combination Sum（39）連到 40 的筆記；206、235 有筆記但未連；141 有新舊兩份筆記。
+
+**index**：NeetCode 列來源數 3→12、摘要更新；原始資料表 Solution 數改為 60 題解 + 1；待消化移除 C 批。source_count 依頁面實際列出的來源計（路線圖、後端面試題、9 篇題解、09 月誌）。
+
+## [2026-12-02] lint | 健康檢查：結構近乎全綠，主要問題是本日 C 批漏讀 2 篇與幾處計數不同步
+
+以 UTF-8 Python 腳本掃 45 個 wiki 內容頁與全 vault（389 個 md/canvas、546 個檔案）。上次 lint 是 2026-08-17。
+
+**結構**：斷鏈 0、錨點 0、孤立頁 0、未登錄 index 0。ambiguous 1 條（`entities/KeyLogger-Server.md` 來源指向 `工作專案/` 同名原始筆記，沿用既有判定）。
+
+**本日 ingest 自己的錯**
+
+- C 批說 08-17 後新增 9 篇題解，實際新增 11 篇：漏了 84. Largest Rectangle in Histogram（10-20）與 875. Koko Eating Bananas（10-28）。覆蓋統計是逐檔計算的，數字不受影響；受影響的是 `NeetCode-刷題路線` 的來源列、高頻陷阱範圍、source_count，以及 index 近期已消化列與上方 C 批 log 的「9 篇」。
+- B 批把 `Postfix-Manager` 的 source_count 改成 4，index 仍寫 2。
+
+**待裁示（未動）**
+
+- `entities/KeyLogger-Server.md` 寫有監聽埠號，與本日移除主機商名稱時採用的座標脫敏約定不一致。
+- `concepts/自製-Claude-Code-Skills.md` 第 21 行以第二人稱寫「你現在跑的 lint 就是它（note-maintain）」，在公開頁上，且不一定成立。
+- `entities/Matt-Pocock.md`、`concepts/Matt-Pocock-Skills-for-Real-Engineers.md`：source_count 1 但沒有〈來源〉段，原始來源是 `好工具推薦/mattpocockskills…`。07-24 留下的格式漂移（emoji 標題、`type` 欄位、`updated` 加引號）仍未統一。
+- `concepts/SRE-學習路徑.md` 來源列 2 條、source_count 寫 1；檔頭有 BOM。
+- `LLM-Wiki` 群組有重疊但定位不同（原文概念／搭建步驟／架構比較／RAG 對照／流程），不建議合併；但 `LLM-Wiki`、`知識庫架構設計`、`RAG-vs-LLM-Wiki`、`Ingest-工作流` 都沒連到 `LLM-Wiki-搭建指南`。
+- 13 處純文字提到 Obsidian、Claude-Code 等 wiki 頁名但整頁未連（`LLM-Wiki` 最多，Obsidian 9 次）。
+- 7 篇舊題解在 08-17 後改寫成新模板（20、42、128、153、238、347、424），〈常見誤區〉尚未提煉。
+- `設計系統實踐` 可補 08-25 簡報的一句：Osaka-Web 刻意選與 CORE-PULSE 相反的視覺方向。
+- 待消化：`個人學習/多益/Leo  English Podcast.md`（11-04～05，飯店與電話英語單字）。
+- 原始區兩個測試殘檔 `個人學習/r.md`、`靈感/隨手靈感.md`（內容為 test／123），在公開 repo 上，唯讀區由使用者決定。
+
+**誤報說明**：Clippings 的「來源比頁面新」全是 07-14 搬資料夾、07-24 改名、07-16 刪除後 07-21 復原，內容沒變；`NeetCode-刷題路線` 與兩個多益頁的 source_count 大於來源條目數，是因為一條列出整個資料夾或多篇，屬彙總寫法；log 裡的 587/465 是標準 SMTP 埠，`OpenCode` 的 `localhost:9090` 是工具預設值。
+
+## [2026-12-02] fix | 使用者裁示「修 1–9」——處理同日 lint 報告的前 9 項
+
+1. **C 批漏讀 84、875**：讀完兩篇的〈常見誤區〉，在 `NeetCode-刷題路線` 高頻陷阱補兩條（84：寬度看彈出後的新頂端、哨兵、`>` 與 `>=`；875：對答案二分的單調性與兩套模板不能混用、每堆各自向上取整）。來源列 9 篇 → 11 篇，source_count 12 → 14；index 該列與近期已消化同步更正。上方 C 批 log 的「9 篇」以本條為準。
+2. **index 計數**：`Postfix-Manager` 2 → 4。
+3. **Matt-Pocock 兩頁**：補〈來源〉段，指向 `好工具推薦/mattpocockskills…`。07-24 留下的格式漂移（emoji 標題、`type` 欄位）仍未統一。
+4. **SRE-學習路徑**：source_count 1 → 2，index 同步。
+5. **LLM-Wiki 群組**：`LLM-Wiki`、`知識庫架構設計`、`RAG-vs-LLM-Wiki`、`Ingest-工作流` 的相關概念補連 `LLM-Wiki-搭建指南`。不合併：五頁分別是原文概念、搭建步驟、架構比較、RAG 對照、流程。
+6. **首次提及補連結**：9 頁補上 Obsidian、Obsidian-插件、Claude-Code、OpenCode 的連結（每頁只連第一次出現，跳過標題、引言、程式碼）。`Ingest-工作流` 的「obsidian CLI」是工具名，未連。
+7. **自製-Claude-Code-Skills**：第二人稱的「你現在跑的 lint 就是它」改寫為客觀描述，並說明 `note-maintain` 與 `llm-wiki` 兩種健康檢查的差別。
+8. **KeyLogger-Server**：移除監聽埠號，改為「固定 TCP 埠（埠號不記錄）」。舊 commit 歷史仍查得到。
+9. **設計系統實踐**：補 08-25 改版簡報的論點（Osaka-Web 刻意走和 CORE-PULSE 相反的方向），來源標註 08-25 改版。
+
+**驗證**：複掃斷鏈 0、孤立頁 0、未登錄 0、index 與頁面來源數全部一致；ambiguous 仍只有 KeyLogger-Server 那條既有判定。
+
+**未處理**：第 10 項（7 篇改寫舊題解、Leo English Podcast）列入 index 待消化；第 11 項兩個測試殘檔在唯讀原始區，由使用者決定。
+
+## [2026-12-02] ingest | lint 第 10 項：7 篇改寫舊題解 + Leo English Podcast
+
+使用者裁示「消化第 10 項」。
+
+- `concepts/NeetCode-刷題路線.md` — 高頻陷阱補〈舊題改寫後補充〉7 條（20、42、128、153、238、347、424，2026-08～10 改寫成新模板），只留可以舉一反三的部分；另加〈跨題共通〉3 條：Python 負索引靜默出錯、兩套二分模板固定配對、雙層迴圈要用聚合分析。來源加一列 7 篇，source_count 14 → 21。
+- `concepts/多益文法體系.md` — 教材範圍補「聽力補充」，新增〈Podcast 情境單字的記法〉：筆記特別標註單複數與一字多義，飯店場景字對應 Part 3／4、Part 7，可與 06 章〈易混淆介系詞片語〉一起複習。未照抄單字表。source_count 37 → 38。
+
+**index**：兩列來源數同步（21、38）；待消化清空為「無」；近期已消化加一筆。

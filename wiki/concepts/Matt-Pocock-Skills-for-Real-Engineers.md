@@ -5,13 +5,13 @@ tags:
   - ai/agent
   - ai/workflow
   - developer-tools
-updated: '2026-07-24'
+updated: 2026-12-02
 source_count: 1
 ---
 
 # Matt Pocock Skills for Real Engineers
 
-**Matt Pocock Skills for Real Engineers**（開源庫名稱 `mattpocock/skills`）是一套專為 AI Agent（如 Claude Code、Cursor、Antigravity 等）設計的**標準工程化作業流程（Procedural Workflows）技能庫**。
+**Matt Pocock Skills for Real Engineers**（開源庫名稱 `mattpocock/skills`）是一套專為 AI Agent（如 [[Claude-Code|Claude Code]]、Cursor、Antigravity 等）設計的**標準工程化作業流程（Procedural Workflows）技能庫**。
 
 其核心精神在於**擺脫「憑感覺寫程式（Vibe Coding）」**，透過規範化、可重複執行的 SOP（Standard Operating Procedures），讓 AI Agent 具備資深工程師的嚴謹思維與軟體工程規範。
 
@@ -62,3 +62,7 @@ source_count: 1
 *   [[Claude-Code-Skills]] — Claude Code 技能機制與標準
 *   [[AI-產品開發工作流]] — AI 輔助開發的流程與實踐
 *   [[Matt-Pocock]] — 專案作者與 AI 工程工作流推廣者
+
+## 來源
+
+- [[mattpocockskills Skills for Real Engineers. Straight from my .agents directory]]（好工具推薦，GitHub README）

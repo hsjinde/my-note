@@ -1,8 +1,8 @@
 ﻿---
 title: SRE 學習路徑
 tags: [SRE, 學習路線, 技能樹]
-updated: 2026-06-04
-source_count: 1
+updated: 2026-12-02
+source_count: 2
 ---
 
 # SRE 學習路徑
@@ -96,6 +96,7 @@ source_count: 1
 ## 相關概念
 
 - [[Ethan]] — 個人技術檔案與專案實績
+- [[靜默失效與對帳]] — 可觀測性的實戰教訓：「有在跑」不等於「看得到」
 
 ## 來源
 

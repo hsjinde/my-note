@@ -1,4 +1,5 @@
 {
   "cssTheme": "AnuPpuccin",
-  "theme": "system"
+  "theme": "system",
+  "showRibbon": true
 }

@@ -1,7 +1,7 @@
 ---
 title: KeyLogger-Server
 tags: [專案, C++, 網路]
-updated: 2026-06-05
+updated: 2026-12-02
 source_count: 1
 ---
 
@@ -11,7 +11,7 @@ C++ Winsock 網路程式，Server-Client 架構的鍵側錄系統。教育用途
 
 ## 架構
 
-- **Server**：一對多通訊，監聽 port 4790，多執行緒處理各 Client
+- **Server**：一對多通訊，監聽固定 TCP 埠（埠號不記錄），多執行緒處理各 Client
 - **Client**：開機自啟，側錄按鍵、截圖、定時回傳
 
 ## Server 功能

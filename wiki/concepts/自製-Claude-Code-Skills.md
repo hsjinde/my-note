@@ -1,7 +1,7 @@
 ---
 title: 自製 Claude Code Skills
 tags: [Claude-Code, skills, 自製工具, 開源]
-updated: 2026-07-21
+updated: 2026-12-02
 source_count: 2
 ---
 
@@ -13,12 +13,12 @@ source_count: 2
 
 | Skill | 一句話 | 觸發 |
 |---|---|---|
-| **note-maintain** | 一個指令跑完 Obsidian vault 維護流水線（健康檢查 → 自動修 → 消化 Clippings → 規則同步 → 寫日誌） | 「lint」「筆記維護」「消化 Clippings」 |
+| **note-maintain** | 一個指令跑完 [[Obsidian]] vault 維護流水線（健康檢查 → 自動修 → 消化 Clippings → 規則同步 → 寫日誌） | 「lint」「筆記維護」「消化 Clippings」 |
 | **ui-fix-verify** | 強制 UI 修改「先量測、後截圖驗證」才准回報完成 | 「太高」「跑版」「手機破版」 |
 | **cloudflare-use** | 繞開 wrangler、直打 REST API 操作 Cloudflare D1 + R2 | 「查 D1 的 users 表」「列 R2 檔案」 |
 | **server-security-audit** | Docker Linux 伺服器可重複執行的安全巡檢 | 「check server security」 |
 
-> **note-maintain** 就是本 vault 的原生環境（`.claude/skills/note-maintain/` 已裝，你現在跑的 lint 就是它）。
+> **note-maintain** 的原生環境就是本 vault（裝在 `.claude/skills/note-maintain/`）。本 vault 另裝了 `llm-wiki` skill，兩者都能跑 wiki 健康檢查：`note-maintain` 一次跑完並自動修安全項目，`llm-wiki` 先列報告、確認後才修。
 
 ### 各 skill 重點
 

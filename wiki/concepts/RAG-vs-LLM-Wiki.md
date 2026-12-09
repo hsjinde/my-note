@@ -1,7 +1,7 @@
 ---
 title: RAG vs LLM Wiki
 tags: [知識管理, AI, 比較]
-updated: 2026-07-16
+updated: 2026-12-02
 source_count: 3
 ---
 
@@ -58,6 +58,7 @@ Karpathy 的核心主張：wiki 查詢應**餵完整 wiki context 給長上下�
 
 - [[LLM-Wiki]] — LLM Wiki 完整介紹
 - [[知識庫架構設計]] — 不同架構的設計比較
+- [[LLM-Wiki-搭建指南]] — 從零搭建的步驟、工具選擇與常見陷阱
 
 ## 來源
 

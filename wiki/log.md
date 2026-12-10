@@ -566,3 +566,26 @@ Windows PowerShell 5.1 的 `Get-Content` 預設以 ANSI 讀 UTF-8，中文全部
 - `concepts/多益文法體系.md` — 教材範圍補「聽力補充」，新增〈Podcast 情境單字的記法〉：筆記特別標註單複數與一字多義，飯店場景字對應 Part 3／4、Part 7，可與 06 章〈易混淆介系詞片語〉一起複習。未照抄單字表。source_count 37 → 38。
 
 **index**：兩列來源數同步（21、38）；待消化清空為「無」；近期已消化加一筆。
+
+## [2026-12-10] lint | 每月例行健康檢查
+
+以 UTF-8 Python 腳本掃 45 個 wiki 內容頁與全 vault wikilink。上次 lint 是 2026-12-02；其後 wiki 只有 12-09 一次同步（即 12-02 fix 第 6 項的補連結），原始區新增 `工作專案/2026-12 工作紀錄.md`、`2026-11 工作紀錄.md` 補週紀錄、`core_rules.md` 加兩條目錄規則。
+
+**結構**：斷鏈 0、孤立頁 0、未登錄 index 0；index 45 列來源數與頁面 `source_count` 全部一致；`Clippings/` 8 篇皆已有 wiki 頁引用或列入「刻意不另建頁」。`log.md` 內兩條歷史紀錄指向已改名／不存在的檔案（`llm-wiki` → `llm-wiki-karpathy-gist`、`Best practice questions`），屬當時紀錄，不改。
+
+**規則檔**：`CLAUDE.md`、`AGENTS.md` 仍只是指向 `core_rules.md` 的指標檔，補充段落與 12-09 新增的 `學習紀錄/`、`個人學習/多益/` 兩條規則無衝突。
+
+**直接修（格式）**
+
+- `entities/Matt-Pocock.md`、`concepts/Matt-Pocock-Skills-for-Real-Engineers.md` — 07-24 留下的格式漂移：標題去 emoji、移除 frontmatter `type` 欄位、`*   ` 清單改 `- `，與其他頁一致。內容未動。
+- `concepts/SRE-學習路徑.md` — 移除檔頭 BOM（frontmatter 因此無法被解析）。
+- `concepts/多益文法-進階難題.md`、`index.md` — `updated` 去掉多餘引號。
+- `index.md` — 「待消化」改為 12-10 盤點，列入兩份工作紀錄的新增段落。
+
+**驗證**：複掃斷鏈 0、孤立頁 0、未登錄 0；`SRE-學習路徑` frontmatter 可正常解析。
+
+**留待決策**
+
+1. 是否 ingest `2026-11 工作紀錄` W1–W3（11/10–11/29，12-02 A 批後才補上）與 `2026-12 工作紀錄` W1：多為 commit 層級例行紀錄（Bubble-Beam 排行榜更新、learn-go 新 repo、OT-Calculator 功能、CORE PULSE UI 修正），知識密度低；建議 12 月底結算後一起判斷。
+2. `工作專案/2026-12 工作紀錄.md` 未結項目「wiki 健康檢查：最後 commit 8/18、上次健檢 8/17」已過時（12-02、12-10 皆已 lint）。原始區唯讀，需使用者或週紀錄排程下次更新時改掉。
+3. 原始區測試殘檔 `個人學習/r.md`、`靈感/隨手靈感.md`（12-02 lint 第 11 項）仍在，是否刪除由使用者決定。

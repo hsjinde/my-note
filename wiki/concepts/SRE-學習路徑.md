@@ -1,4 +1,4 @@
-﻿---
+---
 title: SRE 學習路徑
 tags: [SRE, 學習路線, 技能樹]
 updated: 2026-12-02

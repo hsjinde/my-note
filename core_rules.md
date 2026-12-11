@@ -7,7 +7,7 @@
 - **Wiki 操作**：觸發關鍵字時**優先調用** `/llm-wiki` skill（詳見 `.claude/skills/llm-wiki/SKILL.md`）。
 - **Git**：禁止主動執行 commit/push/reset 等破壞性操作，除非明確要求。
 - **Skills**：新增功能前先檢查 `.claude/skills/` 避免重複。
-- **跨助理同步**：MUSE / DEUT / ORCA 共用的現況板不放本 vault（public repo），見本機 `D:\agent-sync\PROTOCOL.md`。
+- **跨助理同步**：MUSE / DEUT / ORCA 共用的現況板不放本 vault（public repo），放在 private repo `hsjinde/agent-sync` 的 `STATE.md`，規則見同 repo 的 `PROTOCOL.md`。
 
 ## 📁 目錄與知識架構
 - `wiki/`：AI 維護的知識層（concepts/、entities/、queries/）。操作前必讀 `wiki/index.md`，操作後記錄至 `wiki/log.md`。

@@ -7,3 +7,6 @@
 
 # Obsidian 垃圾桶：已刪除檔案的暫存區，保留在磁碟供還原，但不進版控
 .trash/
+
+# Claude Code 本機設定（含 API key）
+.claude/settings.local.json

@@ -1,333 +1,45 @@
 {
-	"nodes": [
-		{
-			"id": "a1b2c3d4e5f60001",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Arrays & Hashing|Arrays & Hashing]]\n\n9 problems | Foundation topic",
-			"x": 80,
-			"y": 320,
-			"width": 340,
-			"height": 110,
-			"color": "6"
-		},
-		{
-			"id": "a1b2c3d4e5f60002",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Two Pointers|Two Pointers]]\n\n5 problems",
-			"x": 580,
-			"y": 250,
-			"width": 300,
-			"height": 90,
-			"color": "5"
-		},
-		{
-			"id": "a1b2c3d4e5f60003",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Stack|Stack]]\n\n7 problems | Supplementary skill",
-			"x": 580,
-			"y": 460,
-			"width": 300,
-			"height": 90,
-			"color": "5"
-		},
-		{
-			"id": "a1b2c3d4e5f60004",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Binary Search|Binary Search]]\n\n7 problems",
-			"x": 1080,
-			"y": 150,
-			"width": 300,
-			"height": 90,
-			"color": "1"
-		},
-		{
-			"id": "a1b2c3d4e5f60005",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Sliding Window|Sliding Window]]\n\n5 problems",
-			"x": 1080,
-			"y": 330,
-			"width": 300,
-			"height": 90,
-			"color": "1"
-		},
-		{
-			"id": "a1b2c3d4e5f60006",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Linked List|Linked List]]\n\n11 problems",
-			"x": 1080,
-			"y": 510,
-			"width": 300,
-			"height": 90,
-			"color": "1"
-		},
-		{
-			"id": "a1b2c3d4e5f60007",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Trees|Trees]]\n\n15 problems | Central hub",
-			"x": 1580,
-			"y": 280,
-			"width": 320,
-			"height": 110,
-			"color": "4"
-		},
-		{
-			"id": "a1b2c3d4e5f60008",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Tries|Tries]]\n\n3 problems",
-			"x": 2140,
-			"y": 100,
-			"width": 300,
-			"height": 90,
-			"color": "2"
-		},
-		{
-			"id": "a1b2c3d4e5f60009",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Backtracking|Backtracking]]\n\n10 problems",
-			"x": 2140,
-			"y": 280,
-			"width": 300,
-			"height": 90,
-			"color": "2"
-		},
-		{
-			"id": "a1b2c3d4e5f60010",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Heap / Priority Queue|Heap / Priority Queue]]\n\n7 problems",
-			"x": 2140,
-			"y": 460,
-			"width": 320,
-			"height": 90,
-			"color": "2"
-		},
-		{
-			"id": "a1b2c3d4e5f60011",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Graphs|Graphs]]\n\n11 problems",
-			"x": 2740,
-			"y": 80,
-			"width": 300,
-			"height": 90,
-			"color": "3"
-		},
-		{
-			"id": "a1b2c3d4e5f60012",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#1-D Dynamic Programming|1-D DP]]\n\n15 problems",
-			"x": 2740,
-			"y": 280,
-			"width": 300,
-			"height": 90,
-			"color": "3"
-		},
-		{
-			"id": "a1b2c3d4e5f60013",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Intervals|Intervals]]\n\n7 problems",
-			"x": 2740,
-			"y": 500,
-			"width": 300,
-			"height": 90,
-			"color": "1"
-		},
-		{
-			"id": "a1b2c3d4e5f60014",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Greedy|Greedy]]\n\n8 problems",
-			"x": 2740,
-			"y": 660,
-			"width": 300,
-			"height": 90,
-			"color": "1"
-		},
-		{
-			"id": "a1b2c3d4e5f60015",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Advanced Graphs|Advanced Graphs]]\n\n8 problems",
-			"x": 3340,
-			"y": 40,
-			"width": 300,
-			"height": 90,
-			"color": "6"
-		},
-		{
-			"id": "a1b2c3d4e5f60016",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#2-D Dynamic Programming|2-D DP]]\n\n12 problems",
-			"x": 3340,
-			"y": 230,
-			"width": 300,
-			"height": 90,
-			"color": "6"
-		},
-		{
-			"id": "a1b2c3d4e5f60017",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Bit Manipulation|Bit Manipulation]]\n\n7 problems",
-			"x": 3340,
-			"y": 450,
-			"width": 300,
-			"height": 90,
-			"color": "6"
-		},
-		{
-			"id": "a1b2c3d4e5f60018",
-			"type": "text",
-			"text": "## [[Go LeetCode Roadmap#Math & Geometry|Math & Geometry]]\n\n8 problems",
-			"x": 3340,
-			"y": 640,
-			"width": 320,
-			"height": 100,
-			"color": "6"
-		}
+	"nodes":[
+		{"id":"a1b2c3d4e5f60001","type":"text","text":"## [[Go LeetCode Roadmap#Arrays & Hashing|Arrays & Hashing]]\n\n9 problems | Foundation topic","x":80,"y":320,"width":340,"height":110,"color":"6"},
+		{"id":"a1b2c3d4e5f60002","type":"text","text":"## [[Go LeetCode Roadmap#Two Pointers|Two Pointers]]\n\n5 problems","x":580,"y":250,"width":300,"height":90,"color":"5"},
+		{"id":"a1b2c3d4e5f60003","type":"text","text":"## [[Go LeetCode Roadmap#Stack|Stack]]\n\n7 problems | Supplementary skill","x":580,"y":460,"width":300,"height":90,"color":"5"},
+		{"id":"a1b2c3d4e5f60004","type":"text","text":"## [[Go LeetCode Roadmap#Binary Search|Binary Search]]\n\n7 problems","x":1080,"y":150,"width":300,"height":90,"color":"1"},
+		{"id":"a1b2c3d4e5f60005","type":"text","text":"## [[Go LeetCode Roadmap#Sliding Window|Sliding Window]]\n\n5 problems","x":1080,"y":330,"width":300,"height":90,"color":"1"},
+		{"id":"a1b2c3d4e5f60006","type":"text","text":"## [[Go LeetCode Roadmap#Linked List|Linked List]]\n\n11 problems","x":1080,"y":510,"width":300,"height":90,"color":"1"},
+		{"id":"a1b2c3d4e5f60007","type":"text","text":"## [[Go LeetCode Roadmap#Trees|Trees]]\n\n15 problems | Central hub","x":1580,"y":280,"width":320,"height":110,"color":"4"},
+		{"id":"a1b2c3d4e5f60008","type":"text","text":"## [[Go LeetCode Roadmap#Tries|Tries]]\n\n3 problems","x":2140,"y":100,"width":300,"height":90,"color":"2"},
+		{"id":"a1b2c3d4e5f60009","type":"text","text":"## [[Go LeetCode Roadmap#Backtracking|Backtracking]]\n\n10 problems","x":2140,"y":280,"width":300,"height":90,"color":"2"},
+		{"id":"a1b2c3d4e5f60010","type":"text","text":"## [[Go LeetCode Roadmap#Heap / Priority Queue|Heap / Priority Queue]]\n\n7 problems","x":2140,"y":460,"width":320,"height":90,"color":"2"},
+		{"id":"a1b2c3d4e5f60011","type":"text","text":"## [[Go LeetCode Roadmap#Graphs|Graphs]]\n\n11 problems","x":2740,"y":80,"width":300,"height":90,"color":"3"},
+		{"id":"a1b2c3d4e5f60012","type":"text","text":"## [[Go LeetCode Roadmap#1-D Dynamic Programming|1-D DP]]\n\n15 problems","x":2740,"y":280,"width":300,"height":90,"color":"3"},
+		{"id":"a1b2c3d4e5f60013","type":"text","text":"## [[Go LeetCode Roadmap#Intervals|Intervals]]\n\n7 problems","x":2740,"y":500,"width":300,"height":90,"color":"1"},
+		{"id":"a1b2c3d4e5f60014","type":"text","text":"## [[Go LeetCode Roadmap#Greedy|Greedy]]\n\n8 problems","x":2740,"y":660,"width":300,"height":90,"color":"1"},
+		{"id":"a1b2c3d4e5f60015","type":"text","text":"## [[Go LeetCode Roadmap#Advanced Graphs|Advanced Graphs]]\n\n8 problems","x":3340,"y":40,"width":300,"height":90,"color":"6"},
+		{"id":"a1b2c3d4e5f60016","type":"text","text":"## [[Go LeetCode Roadmap#2-D Dynamic Programming|2-D DP]]\n\n12 problems","x":3340,"y":230,"width":300,"height":90,"color":"6"},
+		{"id":"a1b2c3d4e5f60017","type":"text","text":"## [[Go LeetCode Roadmap#Bit Manipulation|Bit Manipulation]]\n\n7 problems","x":3340,"y":450,"width":300,"height":90,"color":"6"},
+		{"id":"a1b2c3d4e5f60018","type":"text","text":"## [[Go LeetCode Roadmap#Math & Geometry|Math & Geometry]]\n\n8 problems","x":3340,"y":640,"width":320,"height":100,"color":"6"}
 	],
-	"edges": [
-		{
-			"id": "a1b2c3d4e5f6e001",
-			"fromNode": "a1b2c3d4e5f60001",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60002",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e002",
-			"fromNode": "a1b2c3d4e5f60002",
-			"fromSide": "left",
-			"toNode": "a1b2c3d4e5f60003",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e003",
-			"fromNode": "a1b2c3d4e5f60002",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60004",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e004",
-			"fromNode": "a1b2c3d4e5f60002",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60005",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e005",
-			"fromNode": "a1b2c3d4e5f60002",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60006",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e006",
-			"fromNode": "a1b2c3d4e5f60004",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60007",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e007",
-			"fromNode": "a1b2c3d4e5f60006",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60007",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e008",
-			"fromNode": "a1b2c3d4e5f60007",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60008",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e009",
-			"fromNode": "a1b2c3d4e5f60007",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60009",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e010",
-			"fromNode": "a1b2c3d4e5f60007",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60010",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e011",
-			"fromNode": "a1b2c3d4e5f60009",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60011",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e012",
-			"fromNode": "a1b2c3d4e5f60009",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60012",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e013",
-			"fromNode": "a1b2c3d4e5f60010",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60013",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e014",
-			"fromNode": "a1b2c3d4e5f60010",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60014",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e015",
-			"fromNode": "a1b2c3d4e5f60010",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60015",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e016",
-			"fromNode": "a1b2c3d4e5f60011",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60015",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e017",
-			"fromNode": "a1b2c3d4e5f60011",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60016",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e018",
-			"fromNode": "a1b2c3d4e5f60011",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60018",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e019",
-			"fromNode": "a1b2c3d4e5f60012",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60016",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e020",
-			"fromNode": "a1b2c3d4e5f60012",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60017",
-			"toSide": "left"
-		},
-		{
-			"id": "a1b2c3d4e5f6e021",
-			"fromNode": "a1b2c3d4e5f60017",
-			"fromSide": "right",
-			"toNode": "a1b2c3d4e5f60018",
-			"toSide": "left"
-		}
+	"edges":[
+		{"id":"a1b2c3d4e5f6e001","fromNode":"a1b2c3d4e5f60001","fromSide":"right","toNode":"a1b2c3d4e5f60002","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e002","fromNode":"a1b2c3d4e5f60002","fromSide":"left","toNode":"a1b2c3d4e5f60003","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e003","fromNode":"a1b2c3d4e5f60002","fromSide":"right","toNode":"a1b2c3d4e5f60004","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e004","fromNode":"a1b2c3d4e5f60002","fromSide":"right","toNode":"a1b2c3d4e5f60005","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e005","fromNode":"a1b2c3d4e5f60002","fromSide":"right","toNode":"a1b2c3d4e5f60006","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e006","fromNode":"a1b2c3d4e5f60004","fromSide":"right","toNode":"a1b2c3d4e5f60007","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e007","fromNode":"a1b2c3d4e5f60006","fromSide":"right","toNode":"a1b2c3d4e5f60007","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e008","fromNode":"a1b2c3d4e5f60007","fromSide":"right","toNode":"a1b2c3d4e5f60008","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e009","fromNode":"a1b2c3d4e5f60007","fromSide":"right","toNode":"a1b2c3d4e5f60009","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e010","fromNode":"a1b2c3d4e5f60007","fromSide":"right","toNode":"a1b2c3d4e5f60010","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e011","fromNode":"a1b2c3d4e5f60009","fromSide":"right","toNode":"a1b2c3d4e5f60011","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e012","fromNode":"a1b2c3d4e5f60009","fromSide":"right","toNode":"a1b2c3d4e5f60012","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e013","fromNode":"a1b2c3d4e5f60010","fromSide":"right","toNode":"a1b2c3d4e5f60013","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e014","fromNode":"a1b2c3d4e5f60010","fromSide":"right","toNode":"a1b2c3d4e5f60014","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e015","fromNode":"a1b2c3d4e5f60010","fromSide":"right","toNode":"a1b2c3d4e5f60015","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e016","fromNode":"a1b2c3d4e5f60011","fromSide":"right","toNode":"a1b2c3d4e5f60015","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e017","fromNode":"a1b2c3d4e5f60011","fromSide":"right","toNode":"a1b2c3d4e5f60016","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e018","fromNode":"a1b2c3d4e5f60011","fromSide":"right","toNode":"a1b2c3d4e5f60018","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e019","fromNode":"a1b2c3d4e5f60012","fromSide":"right","toNode":"a1b2c3d4e5f60016","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e020","fromNode":"a1b2c3d4e5f60012","fromSide":"right","toNode":"a1b2c3d4e5f60017","toSide":"left"},
+		{"id":"a1b2c3d4e5f6e021","fromNode":"a1b2c3d4e5f60017","fromSide":"right","toNode":"a1b2c3d4e5f60018","toSide":"left"}
 	]
 }

@@ -25,7 +25,7 @@ description: "[source](https://neetcode.io/roadmap)"
 
 | Problem                      | LeetCode                                                   | Difficulty | Key Points                     | Python 參考                             | Go 筆記 | Progress   |
 | ---------------------------- | ---------------------------------------------------------- | ---------- | ------------------------------ | ------------------------------------- | ----- | ---------- |
-| Contains Duplicate           | https://leetcode.com/problems/contains-duplicate           | Easy       | HashSet duplicate check        | [[217. Contains Duplicate]]           |       | 2026.12.30 |
+| Contains Duplicate           | https://leetcode.com/problems/contains-duplicate           | Easy       | HashSet duplicate check        | [[217. Contains Duplicate]]           | [[217. Contains Duplicate (Go)]] | 2026.12.30 |
 | Valid Anagram                | https://leetcode.com/problems/valid-anagram                | Easy       | Frequency count                | [[242. Valid Anagram]]                |       |            |
 | Two Sum                      | https://leetcode.com/problems/two-sum                      | Easy       | Hash map complement            | [[1. Two Sum]]                        |       |            |
 | Group Anagrams               | https://leetcode.com/problems/group-anagrams               | Medium     | Sorted key / count signature   | [[49. Group Anagrams]]                |       |            |

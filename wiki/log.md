@@ -589,3 +589,9 @@ Windows PowerShell 5.1 的 `Get-Content` 預設以 ANSI 讀 UTF-8，中文全部
 1. 是否 ingest `2026-11 工作紀錄` W1–W3（11/10–11/29，12-02 A 批後才補上）與 `2026-12 工作紀錄` W1：多為 commit 層級例行紀錄（Bubble-Beam 排行榜更新、learn-go 新 repo、OT-Calculator 功能、CORE PULSE UI 修正），知識密度低；建議 12 月底結算後一起判斷。
 2. `工作專案/2026-12 工作紀錄.md` 未結項目「wiki 健康檢查：最後 commit 8/18、上次健檢 8/17」已過時（12-02、12-10 皆已 lint）。原始區唯讀，需使用者或週紀錄排程下次更新時改掉。
 3. 原始區測試殘檔 `個人學習/r.md`、`靈感/隨手靈感.md`（12-02 lint 第 11 項）仍在，是否刪除由使用者決定。
+
+## [2026-12-30] sync | vault skills 精簡，同步 Claude-Code-Skills 頁
+
+- 移除 `.agent/`（12 個 skill，與 `.claude/skills/` 內容完全相同）。
+- `.claude/skills/` 由 12 個減為 8 個：移除 `skill-creator`（全域已有）、`obsidian-canvas-creator`（與 `json-canvas` 重疊）、`excalidraw-diagram` 與 `obsidian-bases`（vault 內沒有對應檔案）。
+- `concepts/Claude-Code-Skills.md`：刪除後三者的列。原始筆記 `個人學習/obsidian相關筆記/目前的skills.md` 唯讀，未改。

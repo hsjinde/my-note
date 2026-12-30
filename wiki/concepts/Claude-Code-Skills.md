@@ -1,7 +1,7 @@
 ---
 title: Claude Code Skills
 tags: [Claude Code, Skills, 工具]
-updated: 2026-12-02
+updated: 2026-12-30
 source_count: 2
 ---
 
@@ -15,15 +15,12 @@ source_count: 2
 |---|---|
 | `obsidian-markdown` | 建立/編輯 [[Obsidian]] Flavored Markdown（wikilink、callout、frontmatter、tag）|
 | `json-canvas` | 建立/編輯 `.canvas` 檔案（node、edge、group）|
-| `obsidian-canvas-creator` | 從文字內容生成 Canvas（MindMap/freeform）|
-| `obsidian-bases` | 建立/編輯 `.base` 資料庫視圖（filter、formula、view）|
 | `obsidian-cli` | 深度操作 vault：讀寫搜尋、plugin/theme 開發、DOM 檢查、截圖 |
 
 ## 圖表與視覺化
 
 | Skill | 用途 |
 |---|---|
-| `excalidraw-diagram` | 從文字生成 Excalidraw 圖（.md/.excalidraw/animated 三種模式）|
 | `mermaid-visualizer` | 文字轉 Mermaid 圖，內建語法錯誤預防 |
 
 ## 網頁與資料處理

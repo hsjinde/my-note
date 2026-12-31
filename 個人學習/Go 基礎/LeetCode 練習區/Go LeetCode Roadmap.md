@@ -23,17 +23,17 @@ description: "[source](https://neetcode.io/roadmap)"
 
 ## Arrays & Hashing
 
-| Problem                      | LeetCode                                                   | Difficulty | Key Points                     | Python 參考                             | Go 筆記 | Progress   |
-| ---------------------------- | ---------------------------------------------------------- | ---------- | ------------------------------ | ------------------------------------- | ----- | ---------- |
+| Problem                      | LeetCode                                                   | Difficulty | Key Points                     | Python 參考                             | Go 筆記                            | Progress   |
+| ---------------------------- | ---------------------------------------------------------- | ---------- | ------------------------------ | ------------------------------------- | -------------------------------- | ---------- |
 | Contains Duplicate           | https://leetcode.com/problems/contains-duplicate           | Easy       | HashSet duplicate check        | [[217. Contains Duplicate]]           | [[217. Contains Duplicate (Go)]] | 2026.12.30 |
-| Valid Anagram                | https://leetcode.com/problems/valid-anagram                | Easy       | Frequency count                | [[242. Valid Anagram]]                |       |            |
-| Two Sum                      | https://leetcode.com/problems/two-sum                      | Easy       | Hash map complement            | [[1. Two Sum]]                        |       |            |
-| Group Anagrams               | https://leetcode.com/problems/group-anagrams               | Medium     | Sorted key / count signature   | [[49. Group Anagrams]]                |       |            |
-| Top K Frequent Elements      | https://leetcode.com/problems/top-k-frequent-elements      | Medium     | Bucket / heap                  | [[347. Top K Frequent Elements]]      |       |            |
-| Encode and Decode Strings    | https://leetcode.com/problems/encode-and-decode-strings    | Medium     | Custom delimiter length-prefix |                                       |       |            |
-| Product of Array Except Self | https://leetcode.com/problems/product-of-array-except-self | Medium     | Prefix & suffix pass           | [[238. Product of Array Except Self]] |       |            |
-| Valid Sudoku                 | https://leetcode.com/problems/valid-sudoku                 | Medium     | Set constraints (row/col/box)  | [[36. Valid Sudoku]]                  |       |            |
-| Longest Consecutive Sequence | https://leetcode.com/problems/longest-consecutive-sequence | Medium     | Hash set starts                | [[128. Longest Consecutive Sequence]] |       |            |
+| Valid Anagram                | https://leetcode.com/problems/valid-anagram                | Easy       | Frequency count                | [[242. Valid Anagram]]                |                                  | 2026.12.31 |
+| Two Sum                      | https://leetcode.com/problems/two-sum                      | Easy       | Hash map complement            | [[1. Two Sum]]                        |                                  |            |
+| Group Anagrams               | https://leetcode.com/problems/group-anagrams               | Medium     | Sorted key / count signature   | [[49. Group Anagrams]]                |                                  |            |
+| Top K Frequent Elements      | https://leetcode.com/problems/top-k-frequent-elements      | Medium     | Bucket / heap                  | [[347. Top K Frequent Elements]]      |                                  |            |
+| Encode and Decode Strings    | https://leetcode.com/problems/encode-and-decode-strings    | Medium     | Custom delimiter length-prefix |                                       |                                  |            |
+| Product of Array Except Self | https://leetcode.com/problems/product-of-array-except-self | Medium     | Prefix & suffix pass           | [[238. Product of Array Except Self]] |                                  |            |
+| Valid Sudoku                 | https://leetcode.com/problems/valid-sudoku                 | Medium     | Set constraints (row/col/box)  | [[36. Valid Sudoku]]                  |                                  |            |
+| Longest Consecutive Sequence | https://leetcode.com/problems/longest-consecutive-sequence | Medium     | Hash set starts                | [[128. Longest Consecutive Sequence]] |                                  |            |
 
 ## Two Pointers
 

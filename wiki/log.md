@@ -595,3 +595,29 @@ Windows PowerShell 5.1 的 `Get-Content` 預設以 ANSI 讀 UTF-8，中文全部
 - 移除 `.agent/`（12 個 skill，與 `.claude/skills/` 內容完全相同）。
 - `.claude/skills/` 由 12 個減為 8 個：移除 `skill-creator`（全域已有）、`obsidian-canvas-creator`（與 `json-canvas` 重疊）、`excalidraw-diagram` 與 `obsidian-bases`（vault 內沒有對應檔案）。
 - `concepts/Claude-Code-Skills.md`：刪除後三者的列。原始筆記 `個人學習/obsidian相關筆記/目前的skills.md` 唯讀，未改。
+
+## [2027-01-01] lint | 每月例行健康檢查
+
+以 Python 腳本掃 45 個 wiki 內容頁與全 vault wikilink，並對照 2026-12-10 上次 lint 之後的原始區變更。
+
+**結構**：內容頁與 index 斷鏈 0、錨點斷鏈 0、孤立頁 0、未登錄 index 0；index 來源數與頁面 `source_count` 一致；`Clippings/` 8 篇皆已有 wiki 頁引用或列入「刻意不另建頁」。`log.md` 的歷史連結（資料夾、已改名檔案）不改。原始區的斷鏈（剪藏作者名、NeetCode 路線圖的 21 與 57）唯讀，不改。
+
+**規則檔**：`CLAUDE.md`、`AGENTS.md` 仍只是指向 `core_rules.md` 的指標檔，與新增的「跨助理同步」規則無衝突。
+
+**直接修（只動 `index.md`）**
+
+- `Claude-Code-Skills` 摘要「19+ 個」→「16 個」，對齊 12-30 移除三列後的頁面。
+- 原始資料位置補登 4 個資料夾：`個人學習/Go 基礎/`、其下 `LeetCode 練習區/`、`個人學習/生成式人工智慧與機器學習導論2025/`、`學習紀錄/`。
+- 篇數更正：多益 75 → 200、工作專案 19 → 23（含作品集 6）。
+- 合併重複的「刻意不另建頁」標題；「尚待消化」改為 2027-01-01 盤點。
+
+**驗證**：修後複掃斷鏈 0、孤立頁 0、未登錄 0、來源數不一致 0。
+
+**上次待決的結果**：測試殘檔已由使用者清掉（`個人學習/r.md` 刪除、`靈感/隨手靈感.md` 清空）；12 月工作紀錄的「上次健檢 8/17」已劃掉結案；11、12 月週紀錄是否消化仍待決，併入下方第 1、2 項。
+
+**留待決策**
+
+1. `CORE-PULSE` 頁過時：`/telemetry` 在 12/07 已移除 Three.js 改原生 WebGL，頁面仍寫 Three.js 與 550KB chunk；12/24 網站定位改為 NLP 與 LLM 應用開發，頁面仍寫往 SRE 走。建議依 12 月工作紀錄更新，`Ethan` 頁的定位一併確認。
+2. 11 月 W1–W3 與 12 月 W1–W4 其餘內容是否消化：建議只挑有通用價值的（`/api/chat` 資安止血、限流原子 upsert），例行更新略過。
+3. Go 教材是否消化：建議新增一頁「Go 基礎」概念頁（11 課講義），並在 `NeetCode-刷題路線` 補一節 Go 版題解。該頁目前寫 Heap/PQ 等四類「仍是零」，只對 Python 題解成立；Go 路線圖目前只有 2 題標完成日期。
+4. 李宏毅第 1 講是否消化：建議併入 `LLM-入門`，不另建頁。
